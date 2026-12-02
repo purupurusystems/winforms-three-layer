@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Common: cross-cutting helpers only. Rules:
+       - no SQL, no database types, no UI types
+       - references nothing in this solution (it is the bottom of the dependency arrow) -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>Purupuru.ThreeLayer.Common</RootNamespace>
+    <AssemblyName>Purupuru.ThreeLayer.Common</AssemblyName>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Screens: forms and user interaction only. Rules:
+       - no SQL text, no System.Data.SqlClient, no connection strings
+       - talks to Data through interfaces obtained from DataModules
+       - references Data and Common; nothing references Screens -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Purupuru.ThreeLayer.Screens</RootNamespace>
+    <AssemblyName>Purupuru.ThreeLayer.Lite</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.csproj" />
+    <ProjectReference Include="..\Data\Data.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- app.ini travels with the exe. Edit the copy in the output folder to switch providers. -->
+    <None Include="app.ini" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
